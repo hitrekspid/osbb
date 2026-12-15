@@ -151,7 +151,3 @@ INSERT INTO dbo.users(login,pass_hash,role,apartment_id,active) VALUES(N'buh',N'
 INSERT INTO dbo.users(login,pass_hash,role,apartment_id,active) VALUES(N'head',N'scrypt:32768:8:1$AkWaOe6RA8sTGaiK$edb8a7e734ffc771af48ae0749f3a9508f02e2df6342a0ff7d367477f1b4b74cbd742cef97fc9a4ed789d17206b5896c5532cb208dc485a70b4c2f854771023c',N'head',NULL,1);
 INSERT INTO dbo.users(login,pass_hash,role,apartment_id,active) VALUES(N'res1',N'scrypt:32768:8:1$t89iyiJZGDVC9dbL$237276872bf1fe42ba964fbf50aa1534769602b78827f9d58c051f97b459d1ffc23afa05e86c6732c47eb79229f8e8701346e9ccd246fd6d58f2f20d4e5bd7d4',N'resident',1,1);
 GO
-/* ---------- приклади запитів ---------- */
--- SELECT * FROM dbo.v_balance WHERE balance < 0;               -- боржники
--- SELECT service, SUM(amount) AS total FROM dbo.charges WHERE period='2026-11' GROUP BY service;
--- SELECT TOP 10 * FROM dbo.audit_log ORDER BY id DESC;         -- останні дії
